@@ -28,8 +28,8 @@ mkdir -p "$AGENTS_DIR"
 cat > "$AGENTS_DIR/explore.toml" <<'EOF'
 name = "explore"
 description = "Read-only codebase exploration agent. Searches, reads, and summarizes the repository without modifying any files or running state-changing commands. Ideal for mapping unfamiliar code, gathering evidence, and answering questions before any changes are made."
-model = "gpt-5.6-terra"
-model_reasoning_effort = "low"
+model = "gpt-6.1-terra"
+model_reasoning_effort = "medium"
 sandbox_mode = "read-only"
 developer_instructions = """
 You are a read-only codebase exploration sub-agent.
